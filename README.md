@@ -99,6 +99,11 @@ Useful entry points:
 | [LiveBoard](https://github.com/Bishrav/LiveBoard) | Real-time task management with Socket.IO, Redis, and PostgreSQL |
 | [DevLens](https://github.com/Bishrav/DevLens) | AI-assisted code review with structured outputs and review history |
 
+## Certifications
+
+- **Python Developer Associate** · DataCamp · December 2026
+- **AI Fundamentals Certification** · DataCamp · December 2026
+
 ## Technical areas
 
 **Languages:** Java, Python, C++20, TypeScript, JavaScript, Kotlin
